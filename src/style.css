@@ -34,6 +34,19 @@ body {
   font-size: 2rem;
   background-color: #8991FA;
   border-top-style: hidden;
+  transition:
+  background-color 0.1s ease,
+  transform 0.1s ease;
+}
+
+.button:hover{
+  background: #5863F8;
+  transform: translateY(-0.2rem);
+}
+
+.button.is-active {
+  background: #5863F8;
+  transform: translateY(-0.2rem);
 }
 
 #app{
@@ -64,7 +77,7 @@ body {
   justify-content:left;
   padding-left: 2rem;
   align-items:center;
-  font-size: 4rem;
+  font-size: 2rem;
 }
 
 #svg-container {
@@ -82,7 +95,7 @@ body {
   grid-row: 1/6;
   justify-content: center;
   align-items: center;
-  font-size: 4rem;
+  font-size: 2rem;
 }
 
 #type {
@@ -92,7 +105,7 @@ body {
   grid-row: 6/11;
   justify-content: center;
   align-items: center;
-  font-size: 4rem;
+  font-size: 2rem;
 }
 
 #title {
